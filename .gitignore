@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Published output
+publish/
+
+# NuGet
+*.nupkg
+packages/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Upstream reference (salt-okunur, büyük repo — track etme)
+reference/upstream/
+
+# Yerel tracker scriptleri — Supabase bağlantısı içerir, GitHub'a gönderilmez
+src/App/AtArayanKelebeklerTools/Trackers/Scripts/

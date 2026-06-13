@@ -1,0 +1,9 @@
+﻿namespace AtArayanKelebeklerTools.Enumerations;
+
+public enum ShrineBuff
+{
+    Unknown,
+    Fame,
+    Silver,
+    Combat
+}

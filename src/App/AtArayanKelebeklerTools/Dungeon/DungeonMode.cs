@@ -1,0 +1,15 @@
+﻿namespace AtArayanKelebeklerTools.Dungeon;
+
+public enum DungeonMode
+{
+    Unknown,
+    Solo,
+    Standard,
+    Avalon,
+    HellGate,
+    Corrupted,
+    Expedition,
+    Mists,
+    MistsDungeon,
+    AbyssalDepths
+}

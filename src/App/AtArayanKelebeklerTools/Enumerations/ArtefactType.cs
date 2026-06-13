@@ -1,0 +1,10 @@
+﻿namespace AtArayanKelebeklerTools.Enumerations;
+
+public enum ArtefactType
+{
+    Unknown,
+    Rune,
+    Soul,
+    Relic,
+    Avalonian
+}
